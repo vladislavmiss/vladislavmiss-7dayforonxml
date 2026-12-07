@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">7 дней до бани</string>
+    <string name="day_counter">День %1$d из %2$d</string>
+    <string name="readiness_progress">Готовность к бане</string>
+    <string name="work_cost">−2 энергии, +15 готовности</string>
+    <string name="buy_cost">−25 бюджета, +20 готовности</string>
+    <string name="rest_gain">+2 энергии</string>
+    <string name="walk_cost">−20 бюджета, до +4 энергии</string>
+    <string name="walk_rule">Если пропустить прогулку, готовность уменьшится на 42.</string>
+    <string name="history">История прохождения</string>
+    <string name="restart">Сыграть заново</string>
+</resources>

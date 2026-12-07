@@ -1,0 +1,23 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:layout_marginTop="12dp">
+    <TextView android:id="@+id/history_title" android:layout_width="match_parent"
+    android:layout_height="wrap_content" android:textStyle="bold" />
+    <TextView android:id="@+id/history_action" android:layout_width="match_parent"
+    android:layout_height="wrap_content"  />
+    <TextView android:id="@+id/history_event" android:layout_width="match_parent"
+    android:layout_height="wrap_content"  />
+    <TextView android:id="@+id/history_comment" android:layout_width="match_parent"
+    android:layout_height="wrap_content" android:visibility="gone" />
+    <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:stretchColumns="0,1,2">
+        <TableRow android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:id="@+id/history_money" android:layout_width="match_parent"
+    android:layout_height="wrap_content"  />
+            <TextView android:id="@+id/history_energy" android:layout_width="match_parent"
+    android:layout_height="wrap_content"  />
+            <TextView android:id="@+id/history_ready" android:layout_width="match_parent"
+    android:layout_height="wrap_content"  />
+        </TableRow>
+    </TableLayout>
+</LinearLayout>
